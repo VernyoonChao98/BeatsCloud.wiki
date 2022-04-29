@@ -2,7 +2,7 @@
 * New users can sign up and log in.
 * New users can use a demo login to try the site.
 * New users can't use certain features without logging in.
-* Logged-in users are directed to their home page.
+* Logged-in users are directed to their home page and can log out.
 * Logged out users are directed to the main home/splash page.
 ## 2. Hosting on Heroku
 ## 3. Songs

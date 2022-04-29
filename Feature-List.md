@@ -19,4 +19,6 @@ https://beatscloud.herokuapp.com/
 ## 6. Playlists
 * All users can look at any playlists
 * Logged-in users can create, view, edit, and delete their playlists.
+* Logged-in users can add any song under their playlist.
+
 

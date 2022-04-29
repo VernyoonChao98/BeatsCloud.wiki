@@ -5,6 +5,7 @@
 * Logged-in users are directed to their home page and can log out.
 * Logged out users are directed to the main home/splash page.
 ## 2. Hosting on Heroku
+https://beatscloud.herokuapp.com/
 ## 3. Songs
 * All users can listen to songs publicly.
 * Logged-in users can create, listen to, edit, and delete their songs.

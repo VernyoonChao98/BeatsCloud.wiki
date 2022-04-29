@@ -13,7 +13,7 @@ https://beatscloud.herokuapp.com/
 * All users can view albums.
 * Logged-in users can create, view, edit, and delete their albums.
 * Logged-in users can add their songs to their albums.
-## 5.Comments
+## 5. Comments
 * All users can view comments under albums.
 * Logged-in users can create, view, edit, and delete their comments under albums.
 ## 6. Playlists
